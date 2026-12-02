@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Devesh5553/problems/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/Devesh5553/problems/tree/master/0061-rotate-list) |
+| [0125-valid-palindrome](https://github.com/Devesh5553/problems/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Devesh5553/problems/tree/master/0283-move-zeroes) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Devesh5553/problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2540-minimum-common-value](https://github.com/Devesh5553/problems/tree/master/2540-minimum-common-value) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Devesh5553/problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Devesh5553/problems/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/Devesh5553/problems/tree/master/0038-count-and-say) |
+| [0125-valid-palindrome](https://github.com/Devesh5553/problems/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Devesh5553/problems/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/Devesh5553/problems/tree/master/0242-valid-anagram) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Devesh5553/problems/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
