@@ -1,10 +1,14 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        res = ""
-        for c in s:
-            if (97 <= ord(c) <= 122) or (65 <= ord(c) <= 90) or (c in "0123456789"):
-                res += c.lower()
+        l, r = 0, len(s) - 1
+        while l <= r:
+            if not s[l].isalnum():
+                l += 1
+            elif not s[r].isalnum():
+                r -= 1
+            elif s[l].lower() != s[r].lower():
+                return False
             else:
-                continue
-        return res == res[::-1]
-            
+                l += 1
+                r -= 1
+        return True
