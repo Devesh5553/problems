@@ -5,18 +5,18 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def insertIntoBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]:
+    def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
         if not root:
             return TreeNode(val)
-        cur = root
+        curr = root
         while True:
-            if cur.val < val:
-                if not cur.right:
-                    cur.right = TreeNode(val)
+            if curr.val > val:
+                if not curr.left:
+                    curr.left = TreeNode(val)
                     return root
-                cur = cur.right
+                curr = curr.left
             else:
-                if not cur.left:
-                    cur.left = TreeNode(val)
+                if not curr.right:
+                    curr.right = TreeNode(val)
                     return root
-                cur = cur.left
+                curr = curr.right
